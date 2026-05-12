@@ -1,2 +1,7 @@
-# demo-estudio-juridico-pestarino-renedo
-Demo web para Estudio Jurídico Pestarino &amp; Renedo — diseñada por eterlab.
+# Estudio Jurídico Pestarino & Renedo
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
